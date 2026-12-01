@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="100%" height="100%" font-family="ConsolasFallback,Consolas,monospace" font-size="16px">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 540" width="100%" height="100%" font-family="ConsolasFallback,Consolas,monospace" font-size="16px">
 <style>
 @font-face {
 src: local('Consolas'), local('Consolas Bold');
@@ -15,33 +15,32 @@ size-adjust: 109%;
 .art {fill: #0969da;}
 text, tspan {white-space: pre;}
 </style>
-<rect width="1120" height="560" fill="#f6f8fa" rx="15"/>
+<rect width="1120" height="540" fill="#f6f8fa" rx="15"/>
 <text x="38" y="30" fill="#24292f">
 <tspan x="38" y="30"><tspan>Aakash Sharma</tspan> -—————————————————————————————————————————————————————————————————————————————————————————————</tspan>
 <tspan x="38" y="50"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ........................................................................... </tspan><tspan class="value">Windows 11, Linux, Android</tspan></tspan>
 <tspan x="38" y="70"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ....................................................................... </tspan><tspan class="value">4 years, 9 months, 29 days</tspan></tspan>
 <tspan x="38" y="90"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> .................................................................... </tspan><tspan class="value">Adaan Digital Solutions Pvt Ltd</tspan></tspan>
-<tspan x="38" y="110"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> .............................................................................. </tspan><tspan class="value">Full Stack Engineer</tspan></tspan>
-<tspan x="38" y="130"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ........................................................................................ </tspan><tspan class="value">VS Code, Vim</tspan></tspan>
-<tspan x="38" y="150"><tspan class="cc">. </tspan></tspan>
-<tspan x="38" y="170"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ......................................... </tspan><tspan class="value">TypeScript, Python, JavaScript, Rust, SQL</tspan></tspan>
-<tspan x="38" y="190"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Frameworks</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">Next.js, React, Node.js, Express.js, FastAPI</tspan></tspan>
-<tspan x="38" y="210"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">AI</tspan>:<tspan class="cc"> .................................................. </tspan><tspan class="value">LLMs, RAG, LangChain, PyTorch, TensorFlow</tspan></tspan>
-<tspan x="38" y="230"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Database</tspan>:<tspan class="cc"> ......................................... </tspan><tspan class="value">PostgreSQL, MongoDB, Redis, Vector Databases</tspan></tspan>
-<tspan x="38" y="250"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">DevOps</tspan>:<tspan class="cc"> ..................................................... </tspan><tspan class="value">Docker, AWS, Vercel, GitHub, CI/CD</tspan></tspan>
-<tspan x="38" y="270"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> ........................................................................... </tspan><tspan class="value">English, Hindi</tspan></tspan>
-<tspan x="38" y="290"><tspan class="cc">. </tspan></tspan>
-<tspan x="38" y="310"><tspan class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Software</tspan>:<tspan class="cc"> ........................................................... </tspan><tspan class="value">AI/LLMs, DevOps, Open Source</tspan></tspan>
-<tspan x="38" y="330"><tspan class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Hardware</tspan>:<tspan class="cc"> ............................................... </tspan><tspan class="value">Custom PC, Mechanical Keyboards, Homelab</tspan></tspan>
-<tspan x="38" y="350"><tspan class="cc">. </tspan></tspan>
-<tspan x="38" y="370"><tspan>- Contact</tspan> -—————————————————————————————————————————————————————————————————————————————————————————————————</tspan>
-<tspan x="38" y="390"><tspan class="cc">. </tspan><tspan class="key">Email</tspan>.<tspan class="key">Personal</tspan>:<tspan class="cc"> ............................................................... </tspan><tspan class="value">aakashsharma.ghd@gmail.com</tspan></tspan>
-<tspan x="38" y="410"><tspan class="cc">. </tspan></tspan>
-<tspan x="38" y="430"><tspan>- GitHub Stats</tspan> -————————————————————————————————————————————————————————————————————————————————————————————</tspan>
-<tspan x="38" y="450"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">109</tspan> <tspan class="cc">{</tspan><tspan class="key">Contributed</tspan>: <tspan class="value">133</tspan><tspan class="cc">}</tspan> <tspan class="cc">|</tspan> <tspan class="key">Stars</tspan>:<tspan class="cc"> ........................................... </tspan><tspan class="value">83</tspan></tspan>
-<tspan x="38" y="470"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> ................................... </tspan><tspan class="value">2,116</tspan> <tspan class="cc">|</tspan> <tspan class="key">Followers</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">40</tspan></tspan>
-<tspan x="38" y="490"><tspan class="cc">. </tspan><tspan class="key">Pull Requests</tspan>:<tspan class="cc"> ................................. </tspan><tspan class="value">2</tspan> <tspan class="cc">|</tspan> <tspan class="key">Issues</tspan>:<tspan class="cc"> ........................................... </tspan><tspan class="value">0</tspan></tspan>
-<tspan x="38" y="510"><tspan class="cc">. </tspan></tspan>
-<tspan x="38" y="530"><tspan class="cc">. </tspan><tspan class="key">Status</tspan>:<tspan class="cc"> ................................................................... </tspan><tspan class="addColor">Building</tspan><tspan class="cc"> • </tspan><tspan class="value">Learning</tspan><tspan class="cc"> • </tspan><tspan class="key">Shipping</tspan></tspan>
+<tspan x="38" y="110"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ........................................................................................ </tspan><tspan class="value">VS Code, Vim</tspan></tspan>
+<tspan x="38" y="130"><tspan class="cc">. </tspan></tspan>
+<tspan x="38" y="150"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ......................................... </tspan><tspan class="value">TypeScript, Python, JavaScript, Rust, SQL</tspan></tspan>
+<tspan x="38" y="170"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Frameworks</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">Next.js, React, Node.js, Express.js, FastAPI</tspan></tspan>
+<tspan x="38" y="190"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">AI</tspan>:<tspan class="cc"> .................................................. </tspan><tspan class="value">LLMs, RAG, LangChain, PyTorch, TensorFlow</tspan></tspan>
+<tspan x="38" y="210"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Database</tspan>:<tspan class="cc"> ......................................... </tspan><tspan class="value">PostgreSQL, MongoDB, Redis, Vector Databases</tspan></tspan>
+<tspan x="38" y="230"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">DevOps</tspan>:<tspan class="cc"> ..................................................... </tspan><tspan class="value">Docker, AWS, Vercel, GitHub, CI/CD</tspan></tspan>
+<tspan x="38" y="250"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> ........................................................................... </tspan><tspan class="value">English, Hindi</tspan></tspan>
+<tspan x="38" y="270"><tspan class="cc">. </tspan></tspan>
+<tspan x="38" y="290"><tspan class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Software</tspan>:<tspan class="cc"> ........................................................... </tspan><tspan class="value">AI/LLMs, DevOps, Open Source</tspan></tspan>
+<tspan x="38" y="310"><tspan class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Hardware</tspan>:<tspan class="cc"> ............................................... </tspan><tspan class="value">Custom PC, Mechanical Keyboards, Homelab</tspan></tspan>
+<tspan x="38" y="330"><tspan class="cc">. </tspan></tspan>
+<tspan x="38" y="350"><tspan>- Contact</tspan> -—————————————————————————————————————————————————————————————————————————————————————————————————</tspan>
+<tspan x="38" y="370"><tspan class="cc">. </tspan><tspan class="key">Email</tspan>.<tspan class="key">Personal</tspan>:<tspan class="cc"> ............................................................... </tspan><tspan class="value">aakashsharma.ghd@gmail.com</tspan></tspan>
+<tspan x="38" y="390"><tspan class="cc">. </tspan></tspan>
+<tspan x="38" y="410"><tspan>- GitHub Stats</tspan> -————————————————————————————————————————————————————————————————————————————————————————————</tspan>
+<tspan x="38" y="430"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">109</tspan> <tspan class="cc">{</tspan><tspan class="key">Contributed</tspan>: <tspan class="value">133</tspan><tspan class="cc">}</tspan> <tspan class="cc">|</tspan> <tspan class="key">Stars</tspan>:<tspan class="cc"> ........................................... </tspan><tspan class="value">83</tspan></tspan>
+<tspan x="38" y="450"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> ................................... </tspan><tspan class="value">2,116</tspan> <tspan class="cc">|</tspan> <tspan class="key">Followers</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">40</tspan></tspan>
+<tspan x="38" y="470"><tspan class="cc">. </tspan><tspan class="key">Pull Requests</tspan>:<tspan class="cc"> ................................. </tspan><tspan class="value">2</tspan> <tspan class="cc">|</tspan> <tspan class="key">Issues</tspan>:<tspan class="cc"> ........................................... </tspan><tspan class="value">0</tspan></tspan>
+<tspan x="38" y="490"><tspan class="cc">. </tspan></tspan>
+<tspan x="38" y="510"><tspan class="cc">. </tspan><tspan class="key">Status</tspan>:<tspan class="cc"> ................................................................... </tspan><tspan class="addColor">Building</tspan><tspan class="cc"> • </tspan><tspan class="value">Learning</tspan><tspan class="cc"> • </tspan><tspan class="key">Shipping</tspan></tspan>
 </text>
 </svg>
